@@ -1,0 +1,13 @@
+# Setup
+
+## 1. Get MeAPI.jar file
+
+You can download latest release from [here](https://github.com/YouHaveTrouble/MeAPI/releases/latest).
+
+## 2. Set up your enviroment variables
+
+You can find a list of env variables here. Variables will be loaded from the environment itself or from the .env file.
+
+## 3. Run the program
+
+Use java 17 or above to run the jar file. You can provide certain arguments to your startup command. Current available argument list is available here.
