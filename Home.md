@@ -6,7 +6,7 @@ You can download latest release from [here](https://github.com/YouHaveTrouble/Me
 
 ## 2. Set up your enviroment variables
 
-You can find a list of env variables here. Variables will be loaded from the environment itself or from the .env file.
+You can find a list of env variables [here](https://github.com/YouHaveTrouble/MeAPI/wiki/environment-variables). Variables will be loaded from the environment itself or from the .env file.
 
 ## 3. Run the program
 
