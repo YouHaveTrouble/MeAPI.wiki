@@ -6,9 +6,10 @@ Port that the application will be run on. This will be overwritten by "port" sta
 
 Discord bot token. You can get one by visiting [discord developers portal](https://discord.com/developers/applications) and creating a bot.
 
-## DISCORD_USER_TAG
+## DISCORD_USER_ID
 
-Full discord user handle. Ex. `SomeUser#1234`
+User for which to check online status. This should be discord snowflake id.
+You can get it by enabling developer mode in discord and right clicking on a user.
 
 ## STEAM_NAME
 
