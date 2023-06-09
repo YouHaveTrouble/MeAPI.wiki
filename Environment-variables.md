@@ -18,3 +18,11 @@ Steam name. Can be obtained by simply displaying your steam profile. Last part o
 ## FFXIV_CHARACTER_ID
 
 Final Fantasy XIV character id. To get your id visit [Lodestone character search](https://na.finalfantasyxiv.com/lodestone/character/), click "new search" and search for your character. Click your character. The last part of the url (the number) is your character ID.
+
+## LOL_REGION
+
+Region for league of legends summoner resolution. Lowercase region code should work. For ex. "eune", "euw".
+
+## LOL_SUMMONER_NAME
+
+League of Legends summoner name to look up.
